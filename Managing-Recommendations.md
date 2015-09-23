@@ -25,32 +25,32 @@ Now open up your theme file and add the html for the recommendation element. The
 
 * The home page
 
-    \<div class="nosto_element" id="frontpage-nosto-1"\>\</div\>
-    \<div class="nosto_element" id="frontpage-nosto-2"\>\</div\>
-    \<div class="nosto_element" id="frontpage-nosto-3"\>\</div\>
+    \<div class="nosto_element" id="frontpage-nosto-1"\>\</div\>  
+    \<div class="nosto_element" id="frontpage-nosto-2"\>\</div\>  
+    \<div class="nosto_element" id="frontpage-nosto-3"\>\</div\>  
     \<div class="nosto_element" id="frontpage-nosto-4"\>\</div\>
 
 * The category pages
 
-  `<div class="nosto_element" id="nosto-page-category1"></div>`
-  `<div class="nosto_element" id="nosto-page-category2"></div>`
+  \<div class="nosto_element" id="nosto-page-category1"\>\</div\>  
+  \<div class="nosto_element" id="nosto-page-category2"\>\</div\>  
 
 * The product pages
 
-    \<div class="nosto_element" id="nosto-page-product1"\>\</div\>
-    \<div class="nosto_element" id="nosto-page-product2"\>\</div\>
-    \<div class="nosto_element" id="nosto-page-product3"\>\</div\>
+    \<div class="nosto_element" id="nosto-page-product1"\>\</div\>  
+    \<div class="nosto_element" id="nosto-page-product2"\>\</div\>  
+    \<div class="nosto_element" id="nosto-page-product3"\>\</div\>  
 
 * The search result page
 
-    \<div class="nosto_element" id="nosto-page-search1"\>\</div\>
-    \<div class="nosto_element" id="nosto-page-search2"\>\</div\>
+    \<div class="nosto_element" id="nosto-page-search1"\>\</div\>  
+    \<div class="nosto_element" id="nosto-page-search2"\>\</div\>  
 
 * The shopping cart page
 
-    \<div class="nosto_element" id="nosto-page-cart1"\>\</div\>
-    \<div class="nosto_element" id="nosto-page-cart3"\>\</div\>
-    \<div class="nosto_element" id="nosto-page-cart2"\>\</div\>
+    \<div class="nosto_element" id="nosto-page-cart1"\>\</div\>  
+    \<div class="nosto_element" id="nosto-page-cart3"\>\</div\>  
+    \<div class="nosto_element" id="nosto-page-cart2"\>\</div\>  
 
 You can place these elements anywhere you like on the page, and Nosto will populate them with product recommendations automatically. Note that the above elements are only the default ones added by the module, and you can add you're own elements in addition or replacing the default ones.
 
