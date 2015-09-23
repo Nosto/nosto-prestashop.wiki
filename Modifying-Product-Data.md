@@ -1,10 +1,10 @@
-In order to modify the product data that is sent to Nosto, you need to create you're own mini-module. Why a new module? Because in addition to the product meta-data that is added to your shops frontend, Nosto also uses a server-to-server API to send product information when products are updated in the PrestaShop backend. This is done to always keep the recommendations up-to-date with the newest information. If you would only override the template file for the meta-data in the frontend, the changes would not affect the API calls form the backend, which would cause Nosto to get conflicting information about the same products.
+In order to modify the product data that is sent to Nosto, you need to create your own mini-module. Why a new module? Because in addition to the product meta-data that is added to your shops frontend, Nosto also uses a server-to-server API to send product information when products are updated in the PrestaShop backend. This is done to always keep the recommendations up-to-date with the newest information. If you would only override the template file for the meta-data in the frontend, the changes would not affect the API calls form the backend, which would cause Nosto to get conflicting information about the same products.
 
 **Note:** you need version 3.0.0 or higher of the Nosto module for this to work.
 
 The module requires only 2 files to work. Below you can find an example module which you can simply copy&paste into your PrestaShop `modules` folder inside your installation. Let's call the module `My Nosto`. First create a folder, `mynosto`, inside your PrestaShop `modules` folder. Then copy paste these 2 files below into that new folder.
 
-**Note:** if you cannot make changes directly inside your PrestaShop installation, you can create the `mynosto` folder locally on your own computer and put the files inside it, after which you create a zip archive of the whole folder that you can then upload in you're PrestaShop backend like any other module.
+**Note:** if you cannot make changes directly inside your PrestaShop installation, you can create the `mynosto` folder locally on your own computer and put the files inside it, after which you create a zip archive of the whole folder that you can then upload in your PrestaShop backend like any other module.
 
 File `config.xml`
 
@@ -159,3 +159,5 @@ File `mynosto.php`
     }
 
 Once you've gotten the module into your PrestaShop installation, you should see the it inside your PrestaShop backend module listing. Click the `Install` button next to the module to install it. Now you can start modifying the product information. The changes you make will be taken into use instantly both in the shop frontend (you can view the changes in the handy Nosto debug toolbar when navigating the product pages) and in the backend API requests.
+
+How does it work? The Nosto module will dispatch an event called `actionNostoProductLoadAfter` whenever the product is loaded for frontend or backend tasks. By listening to this event you add/modify the product before it is used, and thus your changes will be included when the data is sent to Nosto.
