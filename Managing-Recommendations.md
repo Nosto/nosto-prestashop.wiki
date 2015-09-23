@@ -56,4 +56,12 @@ You can place these elements anywhere you like on the page, and Nosto will popul
 
 ## Removing recommendations
 
-## Adding new recommendations 
+If you wish to remove one of the default recommendation elements you can easily do so by going to the module configuration page, and for the correct account toggle of the visibility of the recommendation. These settings are found on the `Recommendations` page of the account management.
+
+Recommendations that are not visible will not be populated with content by Nosto. The recommendation element placeholder will still be added to the site, but it will remain empty and hidden to the users.
+
+## Adding new recommendations
+
+You can add your own customised recommendation elements to your shop by following the same instructions as in the "Add the recommendation element placeholder manually in the theme" section.
+
+Note that the element IDs need to match defined element's in Nosto. These you need to create and configure for you're Nosto account by logging in to the [Nosto backend](https://my.nosto.com).
