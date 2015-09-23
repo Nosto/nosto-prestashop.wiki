@@ -1,0 +1,59 @@
+The module adds a default set of recommendation elements to the shop, that can be moved/removed as you see fit.
+
+Recommendations are by default added to the following pages:
+* The home page
+* The category pages
+* The product pages
+* The search result page
+* The shopping cart page
+
+## Moving recommendations
+
+In order to move the position of a recommendation element, you have the following options:
+
+### Re-position the PrestaShop hook in your theme
+
+The recommendations are all added via PrestaShop hooks, which means that the elements are shown in the places where the hooks are called in the theme files. The benefit of this is that you have full control over the content displayed via this hook, i.e. you can choose the order of the modules that add content using the hook (if there are more than one) or you can choose to disable a specific module content altogether.
+
+By moving the hook call in the template file, which will look something like `{if isset($HOOK_PRODUCT_FOOTER) && $HOOK_PRODUCT_FOOTER}{$HOOK_PRODUCT_FOOTER}{/if}`, you can control where on the page the content will appear. This may not be an option if the hook in question outputs content for other than the Nosto module, as you may want to keep the other content in the place it is in, and just move the Nosto recommendations. In this case you can add the recommendation element manually as described below.
+
+### Add the recommendation element placeholder manually in the theme
+
+Adding the recommendation element manually to the theme is as simple as inserting a html `<div>` element in your theme file. But before that, you want to disable the hook for the module, so that it does not output the recommendation element in the default place as well. This is done in your PrestaShop backend on the `Modules -> Positions` page. Locate the name of the hook you want to remove Nosto from, and choose `Unhook` from dropdown menu on the right hand side for the module.
+
+Now open up your theme file and add the html for the recommendation element. The element html that is used by default is:
+
+* The home page
+
+    \<div class="nosto_element" id="frontpage-nosto-1"\>\</div\>
+    \<div class="nosto_element" id="frontpage-nosto-2"\>\</div\>
+    \<div class="nosto_element" id="frontpage-nosto-3"\>\</div\>
+    \<div class="nosto_element" id="frontpage-nosto-4"\>\</div\>
+
+* The category pages
+
+  `<div class="nosto_element" id="nosto-page-category1"></div>`
+  `<div class="nosto_element" id="nosto-page-category2"></div>`
+
+* The product pages
+
+    \<div class="nosto_element" id="nosto-page-product1"\>\</div\>
+    \<div class="nosto_element" id="nosto-page-product2"\>\</div\>
+    \<div class="nosto_element" id="nosto-page-product3"\>\</div\>
+
+* The search result page
+
+    \<div class="nosto_element" id="nosto-page-search1"\>\</div\>
+    \<div class="nosto_element" id="nosto-page-search2"\>\</div\>
+
+* The shopping cart page
+
+    \<div class="nosto_element" id="nosto-page-cart1"\>\</div\>
+    \<div class="nosto_element" id="nosto-page-cart3"\>\</div\>
+    \<div class="nosto_element" id="nosto-page-cart2"\>\</div\>
+
+You can place these elements anywhere you like on the page, and Nosto will populate them with product recommendations automatically. Note that the above elements are only the default ones added by the module, and you can add you're own elements in addition or replacing the default ones.
+
+## Removing recommendations
+
+## Adding new recommendations 
