@@ -139,7 +139,7 @@ File `mynosto.php`
              * defined values, which will be lost of using this method. For the "tag1" property it is safer to use the
              * method is `Example 1`.
              *
-             * The format is an array containing string values.
+             * The format in an array containing string values.
              */
             // $nosto_product->setTag1(array('test1_tag1', 'test2_tag1'));
             // $nosto_product->setTag2(array('test1_tag2', 'test2_tag2'));
