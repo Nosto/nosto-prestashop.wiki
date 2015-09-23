@@ -2,7 +2,7 @@ In order to modify the product data that is sent to Nosto, you need to create yo
 
 **Note:** you need version 3.0.0 or higher of the Nosto module for this to work.
 
-The module requires only 2 files to work. Below you can find an example module which you can simply copy&paste into your PrestaShop `modules` folder inside your installation. Let's call the module `My Nosto`. First create a folder, `mynosto`, inside your PrestaShop `modules` folder. Then copy paste these 2 files into that new folder:
+The module requires only 2 files to work. Below you can find an example module which you can simply copy&paste into your PrestaShop `modules` folder inside your installation. Let's call the module `My Nosto`. First create a folder, `mynosto`, inside your PrestaShop `modules` folder. Then copy paste these 2 files below into that new folder.
 
 **Note:** if you cannot make changes directly inside your PrestaShop installation, you can create the `mynosto` folder locally on your own computer and put the files inside it, after which you create a zip archive of the whole folder that you can then upload in you're PrestaShop backend like any other module.
 
