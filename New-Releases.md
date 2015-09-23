@@ -12,4 +12,4 @@ When doing new releases of the module, you need to check the following:
 3. Double check the Nosto SDK
     * If you updated the SDK submodule, then you need to make sure it is pointing to the latest commit on the master branch. PrestaShop's release procedure does not work if it point's to any other commit, it **HAS TO BE** the latest master commit.
 
-In order to publish the new release to PrestaShop addons, you need to create a pull-request to the `PrestaShop/nostotagging` repository, which this repository is a fork of. Always create the pull-request from Nosto:master => PrestaShop:master. PrestaShop will then review the release and publish it within a day or two.
+In order to publish the new release to PrestaShop addons, you need to create a pull-request to the `PrestaShop/nostotagging` repository, which this repository is a fork of. Always create the pull-request from Nosto:master => PrestaShop:master. PrestaShop will then review the release and publish it within a day or two. Remember to give a good explanation of the things that have changed in the pull-request comment field. It will help PrestaShop when reviewing.
