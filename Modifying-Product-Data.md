@@ -2,7 +2,7 @@ In order to modify the product data that is sent to Nosto, you need to create yo
 
 The module requires only 2 files to work. Below you can find an example module which you can simply copy&paste into your PrestaShop `modules` folder inside your installation. Let's call the module `My Nosto`. First create a folder, `mynosto`, inside your PrestaShop `modules` folder. Then copy paste these 2 files into that new folder:
 
-`config.xml`
+File `config.xml`
 
     <?xml version="1.0" encoding="UTF-8" ?>
     <module>
@@ -17,7 +17,7 @@ The module requires only 2 files to work. Below you can find an example module w
         <limited_countries></limited_countries>
     </module>
 
-`mynosto.php`
+File `mynosto.php`
 
     <?php
     /**
@@ -106,7 +106,7 @@ The module requires only 2 files to work. Below you can find an example module w
          *
          * @see https://support.nosto.com/get-started/tagging-product-pages/
          */
-        public function hookActionNostoProductLoadAfter(Array $params)
+        public function hookActionNostoProductLoadAfter(array $params)
         {
             /** @var NostoTaggingProduct $nosto_product */
             $nosto_product = $params['nosto_product'];
