@@ -129,6 +129,10 @@ File `mynosto.php`
             // $nosto_product->addTag2('test_tag2');
             // $nosto_product->addTag3('test_tag3');
 
+            // This can be removed when implementing this module, it's here only to
+            // check that the override works when implemented.
+            $nosto_product->addTag3('nosto');
+
             /*
              * Example 2
              *
