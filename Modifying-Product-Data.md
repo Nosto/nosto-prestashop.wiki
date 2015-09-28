@@ -12,7 +12,7 @@ File `config.xml`
     <module>
         <name>mynosto</name>
         <displayName><![CDATA[My Nosto]]></displayName>
-        <version><![CDATA[0.0.1]]></version>
+        <version><![CDATA[0.1.0]]></version>
         <description><![CDATA[Module for overriding Nosto default behavior]]></description>
         <author><![CDATA[Nosto]]></author>
         <tab><![CDATA[advertising_marketing]]></tab>
@@ -43,7 +43,7 @@ File `mynosto.php`
         {
             $this->name = 'mynosto';
             $this->tab = 'advertising_marketing';
-            $this->version = '0.0.1';
+            $this->version = '0.1.0';
             $this->author = 'Nosto';
             $this->need_instance = 1;
             $this->bootstrap = true;
