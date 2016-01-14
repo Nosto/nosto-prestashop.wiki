@@ -8,6 +8,7 @@ The module requires only 2 files to work. Below you can find an example module w
 
 File `config.xml`
 
+```xml
     <?xml version="1.0" encoding="UTF-8" ?>
     <module>
         <name>mynosto</name>
@@ -20,9 +21,11 @@ File `config.xml`
         <need_instance>1</need_instance>
         <limited_countries></limited_countries>
     </module>
+```
 
 File `mynosto.php`
 
+```php
     <?php
     if (!defined('_PS_VERSION_'))
         exit;
@@ -137,6 +140,7 @@ File `mynosto.php`
             // $nosto_product->setImageUrl('http://example.com/p/example.jpg');
         }
     }
+```
 
 Once you've gotten the module into your PrestaShop installation, you should see it inside your PrestaShop backend module listing. Click the `Install` button next to the module to install it. Now you can start modifying the product information. The changes you make will be taken into use instantly both in the shop frontend (you can view the changes in the handy Nosto debug toolbar when navigating the product pages) and in the backend API requests.
 
