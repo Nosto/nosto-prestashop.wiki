@@ -1,11 +1,21 @@
-The module adds a default set of recommendation elements to the shop, that can be moved/removed as you see fit.
+The module adds a default set of recommendation elements to the shop, that can be moved/removed as you see fit. The following recommendation slots are added:
 
-Recommendations are by default added to the following pages:
-* The home page
-* The category pages
-* The product pages
-* The search result page
-* The shopping cart page
+| Page           | Rec Slot                   | Description                                    | Hook            | Custom Hook     |
+|----------------|----------------------------|------------------------------------------------|-----------------|-----------------|
+| Front Page     | `frontpage-nosto-1`        | Personalized Recommendations                   | Home            |                 |
+| Front Page     | `frontpage-nosto-2`        | Best Sellers and Trending Products             | Home            |                 |
+| Front Page     | `frontpage-nosto-3`        | Browsing History                               | Home            |                 |
+| Front Page     | `frontpage-nosto-4`        | Browsing History related Recommendations       | Home            |                 |
+| Category Page  | `nosto-page-category1`     | Best Sellers and Trending Products             | Top             | Category Top    |
+| Category Page  | `nosto-page-category2`     | Browsing History                               | Top             | Category Footer |
+| Product Page   | `nosto-page-product1`      | Cross-Selling and Up-Selling                   | Product Footer  |                 |
+| Product Page   | `nosto-page-product2`      | Cross-Selling and Up-Selling                   | Product Footer  |                 |
+| Product Page   | `nosto-page-product3`      | Cross-Selling and Up-Selling                   | Product Footer  |                 |
+| Cart Page      | `nosto-page-cart1`         | Shopping Cart Recommendations                  | Shopping Cart   |                 |
+| Cart Page      | `nosto-page-cart2`         | Personalized Recommendations                   | Shopping Cart   |                 |
+| Cart Page      | `nosto-page-cart3`         | Best Sellers and Trending Products             | Shopping Cart   |                 |
+| Search Page    | `nosto-page-search1`       | Search and Visit related Recommendations       | Top             | Search Top      |
+| Search Page    | `nosto-page-search2`       | Browsing History                               | Top             | Search Footer   |
 
 ## Moving recommendations
 
