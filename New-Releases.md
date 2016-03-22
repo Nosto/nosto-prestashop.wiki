@@ -15,6 +15,6 @@ In order to publish the new release to PrestaShop addons, you need to create a p
 ### Packaging the module
 In order to create a module package that can be uploaded to Prestashop installation you must zip all of the source files. The zip package must NOT contain any additional files or directories such as .git, .DS_STORE, etc. You can use following command to create the zip package
 
-```zip -r "vX.Y.Z-Nosto - Personalization for PrestaShop.zip" nostotagging -x "*.DS_Store" -x "__MACOSX" -x "*/\.*" -x "*tests/*" -x "*composer*"```   
+```zip -r "vX.X.X-Nosto - Personalization for PrestaShop.zip" nostotagging -x "*.DS_Store" -x "__MACOSX" -x "*/\.*" -x "*tests/*" -x "*composer*"```   
 
-The above command assumes you have your source files under "nostotagging" folder. 
+The above command assumes you have your source files under "nostotagging" folder. Replace the "X.X.X" in package name with applicable version.
