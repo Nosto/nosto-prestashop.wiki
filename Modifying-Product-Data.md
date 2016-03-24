@@ -1,6 +1,6 @@
 In order to modify the product data that is sent to Nosto, you need to create your own mini-module. Why a new module? Because in addition to the product meta-data that is added to your shops frontend, Nosto also uses a server-to-server API to send product information when products are updated in the PrestaShop backend. This is done to always keep the recommendations up-to-date with the newest information. If you would only override the template file for the meta-data in the frontend, the changes would not affect the API calls form the backend, which would cause Nosto to get conflicting information about the same products.
 
-**Note:** you need version 3.0.0 or higher of the Nosto module for this to work.
+**Note:** you need version 2.5.0 or higher of the Nosto module for this to work.
 
 The module requires only 2 files to work. Below you can find an example module which you can simply copy&paste into your PrestaShop `modules` folder inside your installation. Let's call the module `My Nosto`. First create a folder, `mynosto`, inside your PrestaShop `modules` folder. Then copy paste these 2 files below into that new folder.
 
