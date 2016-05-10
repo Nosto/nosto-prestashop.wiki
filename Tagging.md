@@ -2,11 +2,13 @@ The module adds tagging on multiple pages across the shop which are used by the 
 
 | Page     | Description                      | Hook                       |
 |----------|----------------------------------|----------------------------|
-| All      | Customer Tagging                 | `HOOK_TOP`                 |
-| All      | Cart Tagging                     | `HOOK_TOP`                 |
-| All      | Current Category / Brand Tagging | `HOOK_TOP`                 |
-| All      | Search Term Tagging              | `HOOK_TOP`                 |
-| Product  | Product Tagging                  | `HOOK_PRODUCT_FOOTER`      |
-| Order    | Order Tagging                    | `HOOK_ORDER_CONFIRMATION`  |
+| All      | Customer Tagging                 | [`HOOK_TOP`](https://github.com/PrestaShop/PrestaShop/blob/1.6/themes/default-bootstrap/header.tpl#L96)                 |
+| All      | Cart Tagging                     | [`HOOK_TOP`](https://github.com/PrestaShop/PrestaShop/blob/1.6/themes/default-bootstrap/header.tpl#L96)                 |
+| All      | Current Category / Brand Tagging | [`HOOK_TOP`](https://github.com/PrestaShop/PrestaShop/blob/1.6/themes/default-bootstrap/header.tpl#L96)                 |
+| All      | Search Term Tagging              | [`HOOK_TOP`](https://github.com/PrestaShop/PrestaShop/blob/1.6/themes/default-bootstrap/header.tpl#L96)                 |
+| Product  | Product Tagging                  | [`HOOK_PRODUCT_FOOTER`](https://github.com/PrestaShop/PrestaShop/blob/1.6/themes/default-bootstrap/product.tpl#L554)      |
+| Order    | Order Tagging                    | [`HOOK_ORDER_CONFIRMATION`](https://github.com/PrestaShop/PrestaShop/blob/1.6/themes/default-bootstrap/order-confirmation.tpl#L35)  |
+
+In the event that one of more of the tagging blocks do not render into the markup, please ensure that your theme is not missing the default hook placeholders. Examples of what hook references look like in the default Prestashop templates can be viewed by clicking the links in the "Hook" section
 
 More information on how the tagging works can be found on our [tagging guide](http://my.nosto.com/tagging).
