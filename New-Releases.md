@@ -13,8 +13,15 @@ When doing new releases of the module, you need to check the following:
 In order to publish the new release to PrestaShop addons, you need to create a pull-request to the `PrestaShop/nostotagging` repository, which this repository is a fork of. Always create the pull-request from Nosto:master => PrestaShop:master. PrestaShop will then review the release and publish it within a day or two. Remember to give a good explanation of the things that have changed in the pull-request comment field. It will help PrestaShop when reviewing.
 
 ### Packaging the module
-In order to create a module package that can be uploaded to Prestashop installation you must zip all of the source files. The zip package must NOT contain any additional files or directories such as .git, .DS_STORE, etc. You can use following command to create the zip package
+Packaging the module is done with [Phing](https://www.phing.info/). You will get Phing automatically when running composer without excluding the dev depencies. In other words, just run `composer install` in the root directory. The only parameter you must give to phing command is the version. 
 
-```zip -r "vX.X.X-Nosto - Personalization for PrestaShop.zip" nostotagging  -x *.DS_Store -x __MACOSX -x */\.* -x *tests/* -x *composer* -x *package.json* -x *codeception.yml* -x *Gruntfile.js* -x *.git* -x *.idea*```   
+After phing is installed via composer, you must run
 
-The above command assumes you have your source files under "nostotagging" folder. Replace the "X.X.X" in package name with applicable version.
+```bash
+./libs/bin/phing -verbose -Dversion=X.Y.X
+```
+
+For example for version 2.7.1 the command would be 
+```bash
+./libs/bin/phing -verbose -Dversion=2.7.1
+```
