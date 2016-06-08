@@ -25,3 +25,5 @@ For example for version 2.7.1 the command would be
 ```bash
 ./libs/bin/phing -verbose -Dversion=2.7.1
 ```
+
+After successfully running the phing you will find a ready to install package from `$root_dir/build/package` 
