@@ -11,3 +11,11 @@ When developing or testing the module it may be useful to connect it to your loc
 The sample `.env` file can viewed at https://github.com/Nosto/php-sdk/blob/master/.env.example
 
 Note that you can only have one .env file at a time, and if you wish to switch between environments you can copy them into `.env.[environment]` files. This way you can switch the environment by replacing the .env with the correct .env.[environment] file.
+
+## Running PHP Code Sniffer
+In order to meet Prestashop's module validation rules, you must run the PHP Code Sniffer and no errors or warnings can be found. The repo has a custom rules defined in `ruleset.xml`. You must define the `ruleset.xml`as the standard when running phpcs. In case you don't have phpcs installed, you can get it from here: https://github.com/squizlabs/PHP_CodeSniffer    
+
+Once installed go to the root directory and run 
+```bash
+phpcs --standard=ruleset.xml -v .
+```   
