@@ -17,7 +17,7 @@ First thing to do is to add a div to the modal source code and give define the c
                 if (typeof nostojs != 'undefined' && nostojs != null) {
                     try {
                         nostojs(function (api) {
-                            api.loadRecommendations('nosto-page-cart-1')
+                            api.loadRecommendations()
                         });
                     } catch (err) {}
                 }
