@@ -7,3 +7,15 @@ When the module encounters an error, it logs it in the PrestaShop error log. You
 1. Log into Prestashop admin panel.
 2. Navigate to **Advanced Parameters** > **Performance**.
 3. Set **Force compile** to **Yes**, disable **Cache** and save changes.
+
+## Why are my product image URLs incorrect, broken or showing a different image?
+
+Each product in Prestashop can have multiple images. Only one of these images as defined as a "cover" image in Prestashop. The cover image is the default image of the product.
+
+In Prestashop, there are multiple image versions defined. Each image-version has a given width and height. You can view a list of all the image-versions by navigating to "Preferences" / "Images". 
+
+We try to fetch the image-version that is closest to a width of 450px and is enabled for "Products". We then try to get the cover image in that matching image-version.
+
+In the event that the product tagging is broken image URLs, simply go and regenerate all the thumbnails by navigating to "Preferences" / "Images" and checking the options in the last panel named "Regenerate Thumbnails". In the "Select an image" choose "Products" and in the "Erase previous images" switch below choose "No" and then click the "Regenerate Thumbnails" button. 
+
+This will cause Prestashop to regenerate all the product thumbnails. Please exercise caution when clicking this button as this is a slow operation. Please note that in order regenerate thumbnails, you will need to have write permissions on the `img` directory. You can view a list of all your configuration errors by navigating to "Configuration Information" / "Advanced Parameters" and viewing the "Check your Configuration" panel. Problems relating to missing write permissions on image and thumbnail directories are listed here. You will need to rectify these warnings before regenerating thumbnails.
