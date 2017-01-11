@@ -174,8 +174,7 @@ class MyNostoCronUpdateProductsModuleFrontController extends ModuleFrontControll
 				);
 
 				try {
-					if ($nostoProductOperation->upsert()) {
-					}
+					$nostoProductOperation->upsert();
 				} catch (NostoException $e) {
 					$this->customErrors[] = sprintf('Failed to update products. Reason: %s', $e->getMessage()) ;
 				}
