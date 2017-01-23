@@ -46,7 +46,7 @@ class MyNostoCron extends Module
 }
 ```
 
-File `modules/mynostocron/controllers/front/updateProducuts.php`
+File `modules/mynostocron/controllers/front/updateProducts.php`
 
 ```php
 <?php
