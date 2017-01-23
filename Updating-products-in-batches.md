@@ -46,7 +46,8 @@ class MyNostoCron extends Module
 }
 ```
 
-File `modules/mynostocron/controllers/front/mynostocron.php`
+File `modules/mynostocron/controllers/front/updateProducuts.php`
+
 ```php
 <?php
 require_once(_PS_MODULE_DIR_ . '/nostotagging/nostotagging.php');
@@ -253,4 +254,4 @@ class MyNostoCronUpdateProductsModuleFrontController extends ModuleFrontControll
 }
 ```
 
-After the bootstrap and controller are in place you can access the controller from command line by calling `curl -v http:/your.store.com/modules/mynostocron/front/cronUpdateProducts.php?fc=module&module=mynostocron&controller=updateProducts&limit=50&offset=0`. Please note that this controller is accessible only from localhost.
+After the bootstrap and controller are in place you can access the controller from command line by calling `curl -v http:/your.store.com/modules/mynostocron/front/updateProducts.php?fc=module&module=mynostocron&controller=updateProducts&limit=50&offset=0`. Please note that this controller is accessible only from localhost.
