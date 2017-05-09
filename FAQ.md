@@ -19,3 +19,11 @@ We try to fetch the image-version that is closest to a width of 450px and is ena
 In the event that the product tagging has broken or invalid image URLs, you will need to regenerate all the thumbnails by navigating to "Preferences" / "Images" and configuring the last panel named "Regenerate Thumbnails". In the "Select an image" dropdown choose "Products", and in the "Erase previous images" switch below, choose "No". Then click the "Regenerate Thumbnails" button to begin the process.
 
 This will cause Prestashop to regenerate all the product thumbnails. Please exercise caution when clicking this button as this is a slow operation. Please note that in order regenerate thumbnails, you will need to have write permissions on the `img` directory. You can view a list of all your configuration errors by navigating to "Configuration Information" / "Advanced Parameters" and viewing the "Check your Configuration" panel. Problems relating to missing write permissions on image and thumbnail directories are listed here. You will need to rectify these warnings before regenerating thumbnails.
+
+## Why do I get SSL errors about self-signed certificates?
+
+If you get an error that reads something along the lines of "SSL certificate problem: self signed certificate in certificate chain", then there is an error with your SSL certificates.
+
+This error will affect all outbound API calls and will prevent you from creating and account, reconnecting an account or making use of any of the API. 
+
+Nosto does not allow self-signed certificates and you must use from a trusted provider. SSL certificates are free and you can get a free one from a provider such as [Let's Encrypt ](https://letsencrypt.org/)
