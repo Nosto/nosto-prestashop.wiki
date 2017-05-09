@@ -27,3 +27,7 @@ If you get an error that reads something along the lines of "SSL certificate pro
 This error will affect all outbound API calls and will prevent you from creating and account, reconnecting an account or making use of any of the API. 
 
 Nosto does not allow self-signed certificates and you must use from a trusted provider. SSL certificates are free and you can get a free one from a provider such as [Let's Encrypt ](https://letsencrypt.org/)
+
+Use a free service such as [Qualys SSL Labs](https://www.ssllabs.com/ssltest/) to verify your SSL configuration:
+
+![arating](https://cloud.githubusercontent.com/assets/327432/25840303/f80b447e-34a3-11e7-9696-4146257d0eee.png)
