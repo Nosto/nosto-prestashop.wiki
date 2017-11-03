@@ -19,3 +19,6 @@ Once installed go to the root directory and run
 ```bash
 phpcs --standard=ruleset.xml -v .
 ```   
+
+## Development on prestashop 1.7
+Run "composer install --no-dev" to install dependencies excluding development required dependencies
