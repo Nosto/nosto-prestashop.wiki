@@ -37,9 +37,9 @@ The function takes an object with the first argument being the identifier of the
 
 ## Enabling / Disabling Variations
 
-Variations (since `2.3.6`) are enabled by default. You can toggle the variations by navigating to the advanced settings and toggling **Enable Variations** under the **Feature Flags** section.
+Variations (since `3.0.0`) are enabled by default. You can toggle the variations by navigating to the advanced settings and toggling **Enable Variations** under the **Feature Flags** section.
 
-![Variation Settings](https://user-images.githubusercontent.com/327432/31045696-eb2ca8be-a5f1-11e7-94d2-628e75537bdf.png)
+![Variation Settings](https://user-images.githubusercontent.com/327432/34206763-91b494ac-e590-11e7-8dbf-7c86bdefdd01.png)
 
 
 
