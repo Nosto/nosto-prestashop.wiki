@@ -1,6 +1,8 @@
-## Adding variations to cart ![3.0.0](https://img.shields.io/badge/nosto-3.0.0.svg)
+## Adding variations to cart
 
-As of version 2.0.0-RC1, it's possible to add variations (SKUs) directly to cart from recommendations. 
+It is possible to add variations (SKUs) directly to cart from recommendations. 
+
+![3.0.0](https://img.shields.io/badge/nosto-3.0.0-green.svg)
 
 _The function definition is a part of the extension and is automatically added to all pages. You do not need to define the function or include any additional scripts._
 
