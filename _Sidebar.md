@@ -2,7 +2,7 @@
 * [Getting Started](https://github.com/Nosto/nosto-prestashop/wiki/Getting-Started)
 * [Configuring](https://github.com/Nosto/nosto-prestashop/wiki/Configuring)
 * Guides
-  * Managing Blocks (Undocumented)
+  * [Adding & Moving Recommendations](https://github.com/Nosto/nosto-prestashop/wiki/Adding-&-Moving-Recommendations)
   * [Overriding Product Data](https://github.com/Nosto/nosto-prestashop/wiki/Overriding-Product-Data)
 * Features
   * [Variations (Configurable Products)](https://github.com/Nosto/nosto-prestashop/wiki/Variations-(Configurable-Products))
