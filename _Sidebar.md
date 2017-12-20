@@ -7,11 +7,11 @@
 * Features
   * [Variations (Configurable Products)](https://github.com/Nosto/nosto-prestashop/wiki/Variations-(Configurable-Products))
   * [Add to Cart](https://github.com/Nosto/nosto-prestashop/wiki/Add-to-Cart)
-  * Indexer (Undocumented)
   * Customer Group Pricing (Unsupported)
   * [Supplier Cost & Inventory Level](https://github.com/Nosto/nosto-prestashop/wiki/Supplier-Cost-&-Inventory-Level)
   * [Restore Cart Link](https://github.com/Nosto/nosto-prestashop/wiki/Restore-Cart-Link)
   * [Ratings & Reviews](https://github.com/Nosto/nosto-prestashop/wiki/Ratings-&-Reviews)
   * [Multi Currency (Exchange Rates)](https://github.com/Nosto/nosto-prestashop/wiki/Multi-Currency-(Exchange-Rates))
 * [FAQ](https://github.com/Nosto/nosto-prestashop/wiki/FAQ)
+* [Hooks Used for Tagging](https://github.com/Nosto/nosto-prestashop/wiki/Hooks-Used-for-Tagging)
 * [Developing & Contributing](https://github.com/Nosto/nosto-prestashop/wiki/Developing)
