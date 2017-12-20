@@ -23,6 +23,8 @@ phpcs --standard=ruleset.xml -v .
 ## Development on prestashop 1.7
 Run "composer install --no-dev" to install dependencies excluding development required dependencies
 
+## Releasing and Packaging
+
 When doing new releases of the module, you need to check the following:
 
 1. The version number
