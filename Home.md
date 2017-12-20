@@ -1,23 +1,69 @@
-The preferred way of installing the module is through PrestaShop Addons. It can, however, also be installed as a local module or directly from this GitHub repository if needed.
+# Personalization for PrestaShop
 
-For development purposes it is recommended to use the repository approach, as you can then easily keep track of any changes while having the module installed in PrestaShop.
+Increase your conversion rate and average order value by delivering your customers personalized product recommendations throughout their shopping journey.
 
-## PrestaShop Addons
+Nosto allows you to deliver every customer a personalized shopping experience through recommendations based on their unique user behavior - increasing conversion, average order value and customer retention as a result.
 
-The module comes bundled with PrestaShop 1.5 and 1.6. For PrestaShop 1.4 you will need to fetch the module zip archive from the [addons page](http://addons.prestashop.com/en/advertising-marketing-newsletter-modules/18349-nostotagging.html) and upload it in the backend of your PrestaShop installation.
+[http://nosto.com](http://nosto.com/)
 
-To install the module in PrestaShop, navigate to the `Modules` section in the backend and locate the module under the `Advertising & Marketing` section. Then just click the `Install` button next to the module in the list. That's it!
+## Getting started
 
-## Local
+### How it works
 
-The module can also be installed as a local package by uploading the zip archive manually in the PrestaShop backend, or by unpacking it into the PrestaShop `modules` folder inside your installation. Note that the folder name of the module must be `nostotagging`.
+The extension automatically adds product recommendation elements to the shop when installed. Empty `div`
+placeholder elements. These elements will appear on the home page, product pages, category pages, search result pages, the shopping cart page and the order confirmation page. These elements are automatically populated with product recommendations from your shop.
 
-Now the module should be visible in the PrestaShop backend on the `Modules` page. Follow the instructions in section PrestaShop Addons, to install the module.
+This is possible by mining data from the shop when the user visits the pages. For example, when the user is browsing a product page, the product information sent to Nosto, that in turn delivers product recommendations
+based on that product to the shop and displays them to the user.
 
-The module zip archive can be obtained from the [addons page](http://addons.prestashop.com/en/advertising-marketing-newsletter-modules/18349-nostotagging.html) or the projects [releases](https://github.com/Nosto/nostotagging/releases) page on GitHub.
+The more users that are visiting the site, and the more page views they create, the better and more accurate the
+recommendations become.
 
-## Repository
+In addition to the recommendation elements and the real-time data gathering, the extension also includes features for keeping the product information up to date and keeping track of orders in the shop.
 
-For development purposes the module can be installed directly from this GitHub repository by cloning the project to your PrestaShop `modules` folder inside your installation. For the module to work, it's dependencies also need to be installed. These are included as git submodules in the repository, and can be cloned together with the module by using the `--recursive` flag, e.g. `git clone --recursive https://github.com/Nosto/nostotagging.git`.
+Every time a product is updated in the shop, e.g. the price is changed, the information is sent to Nosto over an API. This will sync the data across all the users visiting the shop that will see up to date recommendations.
 
-Now the module should be visible in the PrestaShop backend on the `Modules` page. Follow the instructions in section PrestaShop Addons, to install the module.
+All orders that are placed in the shop are also sent to Nosto. This is done to keep track of the orders that were a direct result of the product recommendations, i.e. when a user clicks a product in the recommendation, adds it to the shopping cart and places the order.
+
+Nosto also keeps track of the order statuses, i.e. when an order is changed to "paid" or "canceled" the order is
+updated over an API.
+
+All you need to take Nosto into use in your shop is to install the extension and create a Nosto account for your
+shop. This is as easy as clicking a button, so read on.
+
+### Installing
+
+You will need to fetch the module archive from the [add-ons page](http://addons.prestashop.com/en/advertising-marketing-newsletter-modules/18349-nostotagging.html) and
+upload the archive to the backend of your PrestaShop installation. Please note that this version of Nosto module is only compatible with Prestashop > 1.5. The latest module version where Prestashop < 1.5 is supported is 2.7.1.   
+
+To install the module in PrestaShop, navigate to the "Modules" section in the backend and locate the module under the
+"Advertising & Marketing" section. Then just click the "Install" button next to the module in the list. That's it.
+
+### Configuration
+
+By clicking the modules "Configure" link in the modules listing, you will be redirected to the Nosto account
+configuration page where you can create and manage your Nosto accounts. You will need a Nosto account for each shop
+(multi-shop) and language in the installation.
+
+Creating the account is as easy as clicking the install button on the page. Note the email field above it. You will need
+to enter your own email to be able to activate your account. After clicking install, the window will refresh and show
+the account configuration.
+
+You can also connect an existing Nosto account to a shop, by using the link below the install button. This will take you to Nosto where you choose the account to connect, and you will then be redirected back where you will see the same configuration screen as when having created a new account.
+
+This concludes the needed configurations in PrestaShop. Now you should be able to view the default recommendations in your shops frontend by clicking the preview button on the page.
+
+You can read more about how to modify Nosto to suit your needs in our [support center](https://support.nosto.com/),
+where you will find PrestaShop related documentation and guides.
+
+## Documentation
+
+For more information, please see our exhaustive [wiki](https://github.com/Nosto/nosto-prestashop/wiki)
+
+## License
+
+Academic Free License ("AFL") v. 3.0
+
+## Dependencies
+
+PrestaShop version 1.5.x - 1.67.x
