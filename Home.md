@@ -31,35 +31,6 @@ updated over an API.
 All you need to take Nosto into use in your shop is to install the extension and create a Nosto account for your
 shop. This is as easy as clicking a button, so read on.
 
-### Installing
-
-You will need to fetch the module archive from the [add-ons page](http://addons.prestashop.com/en/advertising-marketing-newsletter-modules/18349-nostotagging.html) and
-upload the archive to the backend of your PrestaShop installation. Please note that this version of Nosto module is only compatible with Prestashop > 1.5. The latest module version where Prestashop < 1.5 is supported is 2.7.1.   
-
-To install the module in PrestaShop, navigate to the "Modules" section in the backend and locate the module under the
-"Advertising & Marketing" section. Then just click the "Install" button next to the module in the list. That's it.
-
-### Configuration
-
-By clicking the modules "Configure" link in the modules listing, you will be redirected to the Nosto account
-configuration page where you can create and manage your Nosto accounts. You will need a Nosto account for each shop
-(multi-shop) and language in the installation.
-
-Creating the account is as easy as clicking the install button on the page. Note the email field above it. You will need
-to enter your own email to be able to activate your account. After clicking install, the window will refresh and show
-the account configuration.
-
-You can also connect an existing Nosto account to a shop, by using the link below the install button. This will take you to Nosto where you choose the account to connect, and you will then be redirected back where you will see the same configuration screen as when having created a new account.
-
-This concludes the needed configurations in PrestaShop. Now you should be able to view the default recommendations in your shops frontend by clicking the preview button on the page.
-
-You can read more about how to modify Nosto to suit your needs in our [support center](https://support.nosto.com/),
-where you will find PrestaShop related documentation and guides.
-
-## Documentation
-
-For more information, please see our exhaustive [wiki](https://github.com/Nosto/nosto-prestashop/wiki)
-
 ## License
 
 Academic Free License ("AFL") v. 3.0
