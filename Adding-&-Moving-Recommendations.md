@@ -1,8 +1,6 @@
+All recommendations are added through the PrestaShop hook system, which means that they are dependent on existence and positioning of the hooks in the theme.
 
 ## Change position of recommendation elements
-
-All recommendations are added through the PrestaShop hook system, which means that their position is dependent on the
-hooks position in the theme.
 
 In order to change the position of any recommendation element added by Nosto, you can either move the PrestaShop hook
 position in your theme or unlink the Nosto module from the hook and add the elements directly into your theme. Please
