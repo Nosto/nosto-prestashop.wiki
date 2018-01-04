@@ -1,5 +1,5 @@
 
-#### Change position of recommendation elements
+## Change position of recommendation elements
 
 All recommendations are added through the PrestaShop hook system, which means that their position is dependent on the
 hooks position in the theme.
@@ -20,7 +20,7 @@ not include any hooks out-of-the-box for these pages. The module will automatica
 these hooks as well, but for more precise positioning we recommend to include them in your theme. This is as easy as
 adding a line like `{hook h='displayCategoryTop'}` to your theme layout file.
 
-#### Adding new recommendation elements
+## Adding new recommendation elements
 
 The easiest way to add your own recommendation elements is to simply add the placeholder "div" in your theme layout,
 e.g. `<div class="nosto_element" id="{id-of-your-choice}"></div>`. Note that you need to register this new element in
