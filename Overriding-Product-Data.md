@@ -9,26 +9,27 @@ The module requires only 2 files to work. Below you can find an example module w
 File `config.xml`
 
 ```xml
-    <?xml version="1.0" encoding="UTF-8" ?>
-    <module>
-        <name>mynosto</name>
-        <displayName><![CDATA[My Nosto]]></displayName>
-        <version><![CDATA[0.1.0]]></version>
-        <description><![CDATA[Module for overriding Nosto default behavior]]></description>
-        <author><![CDATA[Nosto]]></author>
-        <tab><![CDATA[advertising_marketing]]></tab>
-        <is_configurable>0</is_configurable>
-        <need_instance>1</need_instance>
-        <limited_countries></limited_countries>
-    </module>
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>mynosto</name>
+    <displayName><![CDATA[My Nosto]]></displayName>
+    <version><![CDATA[0.1.0]]></version>
+    <description><![CDATA[Module for overriding Nosto default behavior]]></description>
+    <author><![CDATA[Nosto]]></author>
+    <tab><![CDATA[advertising_marketing]]></tab>
+    <is_configurable>0</is_configurable>
+    <need_instance>1</need_instance>
+    <limited_countries></limited_countries>
+</module>
 ```
 
 File `mynosto.php`
 
 ```php
-    <?php
+<?php
 
 if (!defined('_PS_VERSION_')) exit;
+
 /**
  * Module for overriding Nosto default behavior.
  *
