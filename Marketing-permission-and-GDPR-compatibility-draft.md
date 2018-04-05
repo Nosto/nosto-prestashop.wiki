@@ -6,6 +6,7 @@ By default Nosto's prestashop extension uses prestashop newsletter subscription 
 
 <img width="758" alt="create_new_customer_account" src="https://user-images.githubusercontent.com/15191701/38088088-49ef30fc-3363-11e8-9287-d5b4911e23b0.png">
 
+
 If your store has a custom process for gathering marketing permissions or the default logic explained above doesn't fit for your store, you can extend Nosto's prestashop extension and amend your logic to the extension. Please read more detailed instructions below.
 
 # Adding custom marketing permission detection
