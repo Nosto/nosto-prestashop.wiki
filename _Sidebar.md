@@ -4,7 +4,7 @@
 * Guides
   * [Adding & Moving Recommendations](Adding-&-Moving-Recommendations)
   * [Overriding Product Data](Overriding-Product-Data)
-  * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
+  * [Marketing permission and GDPR compatibility(draft)](Marketing-permission-and-GDPR-compatibility)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
