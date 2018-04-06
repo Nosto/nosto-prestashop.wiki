@@ -71,7 +71,7 @@ class MyNosto extends Module
     /**
      * Module installer.
      *
-     * Registers the `actionNostoProductLoadAfter` in order to modify the product data that is sent to Nosto.
+     * Registers the event listener for nosto events
      *
      * @return bool
      */
