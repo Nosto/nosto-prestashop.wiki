@@ -1,5 +1,4 @@
 * [Installing](Installing)
-* [Getting Started](Getting-Started)
 * [Configuring](Configuring)
 * Guides
   * [Adding & Moving Recommendations](Adding-&-Moving-Recommendations)
