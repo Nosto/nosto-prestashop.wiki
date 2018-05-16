@@ -2,6 +2,7 @@
 * [Configuring](Configuring)
 * Guides
   * [Adding & Moving Recommendations](Adding-&-Moving-Recommendations)
+  * [Overriding or Extending Functionalities](Overriding-or-extending-functionalities)
   * [Overriding Product Data](Overriding-Product-Data)
   * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
 * Features
