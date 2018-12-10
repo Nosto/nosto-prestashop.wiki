@@ -6,7 +6,6 @@
   * [Overriding or Extending Functionalities](Overriding-or-extending-functionalities)
   * [Overriding Product Data](Overriding-Product-Data)
   * [Bulk Product Updates via Cron](Updating-products-in-batches)
-  * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
@@ -15,5 +14,6 @@
   * [Restore Cart Link](Restore-Cart-Link)
   * [Ratings & Reviews](Ratings-&-Reviews)
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
+  * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
 * [FAQ](FAQ)
 * [Developing & Contributing](Developing)
