@@ -1,6 +1,7 @@
 * [Installing](Installing)
 * [Configuring](Configuring)
 * Guides
+  * [Fixing Broken Tagging](Fixing-Broken-Tagging)
   * [Adding & Moving Recommendations](Adding-&-Moving-Recommendations)
   * [Overriding or Extending Functionalities](Overriding-or-extending-functionalities)
   * [Overriding Product Data](Overriding-Product-Data)
