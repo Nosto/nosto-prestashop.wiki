@@ -1,12 +1,12 @@
 You can extend the functionality of Nosto module and modify what data is sent to Nosto.
 
-In order to extend Nosto module you must create a small Prestashop module. This way, you can override the data in product model, order model or any other functionality provided by Nosto module.
+In order to extend Nosto module, you must create a small Prestashop module. This way, you can override the data in product model, order model or any other functionality provided by Nosto module.
 
-You need two configuration files for your custom module: the main module file and the actual module configuration that defines the overrides.
+![2.5.0](https://img.shields.io/badge/nosto-2.5.0-green.svg)
 
-**Note:** you need version 2.5.0 or higher of the Nosto module for this to work.
+You need two configuration files for your custom module - the main module file and the actual module configuration that defines the overrides.
 
-The module requires only 2 files to work. Below you can find an example module which you can simply copy&paste into your PrestaShop `modules` folder inside your installation. Let's call the module `My Nosto`. First create a folder, `mynosto`, inside your PrestaShop `modules` folder. Then copy paste these 2 files below into that new folder.
+Below you can find an example module which you can simply copy&paste into your PrestaShop `modules` folder inside your installation. Let's call the module `My Nosto`. First create a folder, `mynosto`, inside your PrestaShop `modules` folder. Then copy paste these 2 files below into that new folder.
 
 **Note:** if you cannot make changes directly inside your PrestaShop installation, you can create the `mynosto` folder locally on your own computer and put the files inside it, after which you create a zip archive of the whole folder that you can then upload in your PrestaShop backend like any other module.
 
