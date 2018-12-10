@@ -1,8 +1,8 @@
-If your store has a custom process for gathering marketing permissions or the default logic explained above doesn't fit for your store, you can extend Nosto's prestashop extension and amend your logic to the extension. Please read more detailed instructions below.
+In order to modify the customer data that is sent to Nosto, you need to create your own mini-module. Please read the basics [how to extend or override data in Nosto extension](https://github.com/Nosto/nosto-prestashop/wiki/Overriding-or-extending-functionalities)
 
-# Adding custom marketing permission detection
-In order to modify marketing permission detection you must create a small prestashop module. Start by following the steps described in the wiki page [Overriding Product Data](https://github.com/Nosto/nosto-prestashop/wiki/Overriding-Product-Data). But instead of overriding product data, it overrides customer data and order data.
+For modifying Nosto's customer data you must register hook `actionNostoCustomerLoadAfter` and the `actionNostoOrderLoadAfter` and implement corresponding action methods. Below is an example of how your `MyNosto` class could look like.
 
+File `modules/mynosto/mynosto.php`
 
 ## Required files and configurations
 
