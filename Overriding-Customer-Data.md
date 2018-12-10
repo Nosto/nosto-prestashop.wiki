@@ -1,6 +1,6 @@
 In order to modify the customer data that is sent to Nosto, you need to create your own mini-module. Please read the basics [how to extend or override data in Nosto extension](https://github.com/Nosto/nosto-prestashop/wiki/Overriding-or-extending-functionalities)
 
-For modifying Nosto's customer data you must register hook `actionNostoCustomerLoadAfter` and the `actionNostoOrderLoadAfter` and implement corresponding action methods. Below is an example of how your `MyNosto` class could look like.
+For modifying Nosto's customer data you must register hook **`actionNostoCustomerLoadAfter`** and the **`actionNostoOrderLoadAfter`** and implement corresponding action methods. Below is an example of how your `MyNosto` class could look like.
 
 File `modules/mynosto/mynosto.php`
 
