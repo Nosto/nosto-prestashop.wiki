@@ -58,6 +58,12 @@ During the module installation, some new hooks are also created. These are:
 
 These can be used to position the recommendations on the product category and search result pages, as PrestaShop does not include any hooks out-of-the-box for these pages. The module will automatically add the recommendations without these hooks as well, but for more precise positioning we recommend to include them in your theme. This is as easy as adding a line like `{hook h='displayCategoryTop'}` to your theme layout file.
 
+## Removing recommendations elements
+
+If you wish to remove one of the default recommendation elements you can easily do so by going to the module configuration page, and for the correct account toggle of the visibility of the recommendation. These settings are found on the Recommendations page of the account management.
+
+Recommendations that are not visible will not be populated with content by Nosto. The recommendation element placeholder will still be added to the site, but it will remain empty and hidden to the users.
+
 ## Adding new recommendation elements
 
 The easiest way to add your own recommendation elements is to simply add the placeholder "div" in your theme layout, e.g. `<div class="nosto_element" id="{id-of-your-choice}"></div>`. Note that you need to register this new element in your [Nosto account settings](https://my.nosto.com/), so that Nosto can start using it.
