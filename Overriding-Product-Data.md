@@ -1,6 +1,6 @@
 In order to modify the product data that is sent to Nosto, you need to create your own mini-module. Please read the basics [how to extend or override data in Nosto extension](https://github.com/Nosto/nosto-prestashop/wiki/Overriding-or-extending-functionalities)
 
-For modifying Nosto's product data you must register hook `actionNostoProductLoadAfter` and implement corresponding action method. Below is an example of how your `MyNosto` class could look like.
+For modifying Nosto's product data you must register hook **`actionNostoProductLoadAfter`** and implement corresponding action method. Below is an example of how your `MyNosto` class could look like.
 
 File `modules/mynosto/mynosto.php`
 
