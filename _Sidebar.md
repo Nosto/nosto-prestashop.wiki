@@ -5,6 +5,7 @@
   * [Adding & Moving Recommendations](Adding-&-Moving-Recommendations)
   * [Overriding or Extending Functionalities](Overriding-or-extending-functionalities)
   * [Overriding Product Data](Overriding-Product-Data)
+  * [Overriding Customer Data](Overriding-Customer-Data)
   * [Bulk Product Updates via Cron](Updating-products-in-batches)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
