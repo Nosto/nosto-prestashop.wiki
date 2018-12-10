@@ -115,23 +115,23 @@ If you were to extend the product model using the example given above, you would
 
 Nosto module dispatches following hooks.
 
-| Object                        | Hook                                    |
-|-------------------------------|-----------------------------------------|
-| NostoBrand                    | actionNostoBrandLoadAfter               |
-| NostoCart                     | actionNostoCartLoadAfter                |
-| NostoCategory                 | actionNostoCategoryLoadAfter            |
-| NostoCurrentUser              | actionNostoCurrentUserLoadAfter         |
-| NostoCurrentVariation         | actionNostoCurrentVariationLoadAfter    |
-| NostoCustomer                 | actionNostoCustomerLoadAfter            |
-| NostoExchangeRates            | actionNostoExchangeRatesLoadAfter       |
-| NostoIframe                   | actionNostoIframeLoadAfter              |
-| NostoOauth                    | actionNostoOauthLoadAfter               | 
-| NostoOrder                    | actionNostoOrderLoadAfter               |
-| NostoProduct                  | actionNostoProductLoadAfter             |
-| NostoSearch                   | actionNostoBrandLoadAfter               |
-| NostoAccountBilling           | actionNostoAccountBillingLoadAfter      |
-| NostoAccountOwner             | actionNostoAccountOwnerLoadAfter        |
-| NostoAccountSignup            | actionNostoAccountSignupLoadAfter       |
-| NostoOrderBuyer               | actionNostoOrderBuyerLoadAfter          |
-| NostoOrderStatus              | actionNostoOrderStatusLoadAfter         |
-| NostoVariationKeyCollection   | actionVariationKeyCollectionLoadAfter   |
+| Object                          | Hook                                      |
+|---------------------------------|-------------------------------------------|
+| `NostoBrand`                    | `actionNostoBrandLoadAfter`               |
+| `NostoCart`                     | `actionNostoCartLoadAfter`                |
+| `NostoCategory`                 | `actionNostoCategoryLoadAfter`            |
+| `NostoCurrentUser`              | `actionNostoCurrentUserLoadAfter`         |
+| `NostoCurrentVariation`         | `actionNostoCurrentVariationLoadAfter`    |
+| `NostoCustomer`                 | `actionNostoCustomerLoadAfter`            |
+| `NostoExchangeRates`            | `actionNostoExchangeRatesLoadAfter`       |
+| `NostoIframe`                   | `actionNostoIframeLoadAfter`              |
+| `NostoOauth`                    | `actionNostoOauthLoadAfter`               | 
+| `NostoOrder`                    | `actionNostoOrderLoadAfter`               |
+| `NostoProduct`                  | `actionNostoProductLoadAfter`             |
+| `NostoSearch`                   | `actionNostoBrandLoadAfter`               |
+| `NostoAccountBilling`           | `actionNostoAccountBillingLoadAfter`      |
+| `NostoAccountOwner`             | `actionNostoAccountOwnerLoadAfter`        |
+| `NostoAccountSignup`            | `actionNostoAccountSignupLoadAfter`       |
+| `NostoOrderBuyer`               | `actionNostoOrderBuyerLoadAfter`          |
+| `NostoOrderStatus`              | `actionNostoOrderStatusLoadAfter`         |
+| `NostoVariationKeyCollection`   | `actionVariationKeyCollectionLoadAfter`   |
