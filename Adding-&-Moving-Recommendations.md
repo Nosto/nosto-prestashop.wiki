@@ -20,6 +20,30 @@ The module adds a default set of recommendation elements to the shop, that can b
 | Search   | `nosto-page-search2`   | Browsing History                          | `HOOK_TOP`               | `HOOK_SEARCH_FOOTER`   |
 | Order    | `thankyou-nosto-1`     | Order Related Recommendations             | `HOOK_ORDER_CONFIRMATION`|                        |
 
+## Custom Hooks:
+
+Prestashop does not provide it's own top and footer hooks for the category page. In order to overcome this limitation we have provided a workaround:
+
+1. Autoslots: In order to compensate for the missing hooks, there is a custom JS that finds a DIV element with the class `center-column` and appends and prepends the respective slots before and after this DIV. This DIV element — present on most Prestashop themes — is the container for the main content block.
+2. Custom Hooks: We have created four custom hooks that can be explicitly placed on the category and search pages for precise positioning of the top and footer recommendation slots of the category and search pages.
+
+### Category Page:
+
+Edit the search template and place the following snippet precisely where you you want the top and footer recommendations to appear.
+
+| Page   |                                                                                          |
+|--------|------------------------------------------------------------------------------------------|
+| Top    | `{if isset($HOOK_CATEGORY_TOP) && $HOOK_CATEGORY_TOP}{$HOOK_CATEGORY_TOP}{/if}`          |
+| Footer | `{if isset($HOOK_CATEGORY_FOOTER) && $HOOK_CATEGORY_FOOTER}{$HOOK_CATEGORY_FOOTER}{/if}` |
+
+### Search Page:
+
+Edit the search template and place the following snippet precisely where you you want the top and footer recommendations to appear.
+
+| Page   |                                                                                          |
+|--------|------------------------------------------------------------------------------------------|
+| Top    | `{if isset($HOOK_SEARCH_TOP) && $HOOK_SEARCH_TOP}{$HOOK_SEARCH_TOP}{/if}`                |
+| Footer | `{if isset($HOOK_SEARCH_FOOTER) && $HOOK_SEARCH_FOOTER}{$HOOK_SEARCH_FOOTER}{/if}`       |
 
 ## Change position of recommendation elements
 
