@@ -15,5 +15,4 @@
   * [Ratings & Reviews](Ratings-&-Reviews)
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
 * [FAQ](FAQ)
-* [Hooks Used for Tagging](Hooks-Used-for-Tagging)
 * [Developing & Contributing](Developing)
