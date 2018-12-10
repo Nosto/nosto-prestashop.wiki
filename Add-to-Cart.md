@@ -14,7 +14,23 @@ The first argument is the id of variation, and the second one being the element 
 Nosto.addProductToCart('124', this);
 ```
 
-A common way to implement the functionality of adding variation directly to cart is to implement drop down of available variations for recommended products. The selected variation id is then picked up from the drop down and passed to the `Nosto.addSkuToCart` method. An example implementation can be found below.
+### Leveraging Quantities
+
+![3.0.0](https://img.shields.io/badge/nosto-3.0.0-red.svg)
+
+As of version `3.0.0` you can also pass the quantity as a parameter.
+
+```javascript
+Nosto.addSkuToCart({productId: '425', skuId: '310'}, this, 5)
+```
+
+### Adding Multiple Products
+
+It is not possible to add multiple products to the cart at once. Please see issue https://github.com/Nosto/nosto-prestashop/issues/263
+
+## Use Cases
+
+A common way to implement the functionality to add a variation directly to cart is to implement drop down of available variations for recommended products. The selected variation id is then picked up from the drop down and passed to the `Nosto.addSkuToCart` method. An example implementation can be found below.
 
 ```html
 #if($product.skus.size() > 0)
@@ -32,7 +48,7 @@ A common way to implement the functionality of adding variation directly to cart
       </select>
     </label>
   </div>
-  <button onclick="Nosto.addProductToCart(document.getElementById('selected_sku').value, this);return false;" class="nosto-btn">
+  <button onclick="Nosto.addSkuToCart({productId: '$!product.productId', skuId: document.getElementById('selected_sku').value}, this);return false;" class="nosto-btn">
     <img src="$!props.display.buyButtonIcon.url" width="15" height="15">
   </button>
 #end
