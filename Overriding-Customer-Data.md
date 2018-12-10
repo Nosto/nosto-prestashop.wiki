@@ -4,27 +4,6 @@ For modifying Nosto's customer data you must register hook `actionNostoCustomerL
 
 File `modules/mynosto/mynosto.php`
 
-## Required files and configurations
-
-##### 1. The config file `config.xml`
-
-```xml
-<?xml version="1.0" encoding="UTF-8" ?>
-<module>
-    <name>mynosto</name>
-    <displayName><![CDATA[My Nosto]]></displayName>
-    <version><![CDATA[0.1.0]]></version>
-    <description><![CDATA[Module for overriding Nosto default behavior]]></description>
-    <author><![CDATA[Nosto]]></author>
-    <tab><![CDATA[advertising_marketing]]></tab>
-    <is_configurable>0</is_configurable>
-    <need_instance>1</need_instance>
-    <limited_countries></limited_countries>
-</module>
-```
-
-##### 2. The main file of the plugin `mynosto.php`
-
 ```php
 <?php
 if (!defined('_PS_VERSION_')) exit;
