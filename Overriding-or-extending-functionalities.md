@@ -31,7 +31,7 @@ Creating an override requires a few files to be created. Follow the guide below 
 </module>
 ```
 
-##### 1. The module class `modules/mynosto/mynosto.php`
+##### 2. The module class `modules/mynosto/mynosto.php`
 
 This file contains the actual override and follows the conventions of creating a standard Prestashop module. It is in this class that you will need to register the subscribers or hooks for whatever event you will be listening for.
 
