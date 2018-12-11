@@ -10,7 +10,11 @@ Below you can find an example module which you can simply copy&paste into your P
 
 **Note:** if you cannot make changes directly inside your PrestaShop installation, you can create the `mynosto` folder locally on your own computer and put the files inside it, after which you create a zip archive of the whole folder that you can then upload in your PrestaShop backend like any other module.
 
-File `modules/mynosto/config.xml`
+## Directory Structure
+
+Creating an override requires a few files to be created. Follow the guide below and simply copy-paste the content into the specified locations. This will form the scaffold of your new override.
+
+##### 1. The module configuration `modules/mynosto/config.xml`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -27,9 +31,9 @@ File `modules/mynosto/config.xml`
 </module>
 ```
 
-File `modules/mynosto/mynosto.php`
+##### 1. The module class `modules/mynosto/mynosto.php`
 
-This file contains the actual ovverride and follows the conventions of creating a standard Prestashop module. It is in this class that you will need to register the subscribers or hooks for whatever event you will be listening for.
+This file contains the actual override and follows the conventions of creating a standard Prestashop module. It is in this class that you will need to register the subscribers or hooks for whatever event you will be listening for.
 
 ```php
 <?php
