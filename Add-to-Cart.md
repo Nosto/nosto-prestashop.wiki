@@ -1,10 +1,8 @@
-## Adding variations to cart
-
 It is possible to add variations (SKUs) directly to cart from recommendations. 
 
 ![3.0.0](https://img.shields.io/badge/nosto-3.0.0-green.svg)
 
-_The function definition is a part of the extension and is automatically added to all pages. You do not need to define the function or include any additional scripts._
+**Note:** The function definition is a part of the extension and is automatically added to all pages. You do not need to define the function or include any additional scripts.
 
 In order to do this, you must pass the product id of the actual variation `Nosto.addSkuToCart` method.
 
