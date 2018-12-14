@@ -105,7 +105,10 @@ class MyNosto extends Module
 
 Once you've got the module into your PrestaShop installation, you should see it inside your PrestaShop backend module listing. Click the `Install` button next to the module to install it. Now you can start modifying the product information. The changes you make will be taken into use instantly both in the shop frontend (you can view the changes in the handy Nosto debug toolbar when navigating the product pages) and in the backend API requests.
 
-Please note that if you add or remove registered hooks you need to Reset the custom module in PrestaShop babkend module listing.  
+If you are using PrestaShop 1.7 you should install the plugin through the command line using the command 
+`bin/console prestashop:module install mynosto`. 
+
+Please note that if you add or remove registered hooks you need to Reset the custom module in PrestaShop backend module listing.  
 
 ## Verifying
 
