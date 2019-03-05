@@ -18,7 +18,10 @@ The customer's active currency is denoted by some embedded semantic markup on al
 
 ## Enabling / Disabling Multi-Currency
 
-There are no toggles for multi-currency. If your store has multi-currency, the exchanges rates are automatically used for dynamic currency conversion.
+You can enable or disable multi-currency from Nosto module's settings in Prestashop. 
+
+<img width="1245" alt="module_manager_ _prestashop" src="https://user-images.githubusercontent.com/15191701/53793717-19cb0f00-3f37-11e9-9d6a-a68153051d71.png">
+
 
 ## Updating Exchange Rates
 
