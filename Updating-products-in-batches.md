@@ -117,8 +117,6 @@ class MyNostoCronUpdateProductsModuleFrontController extends ModuleFrontControll
 		if (Tools::getValue('offset')) {
 			$this->offset =  Tools::getValue('offset');
 		}
-
-		NostoHttpRequest::$responseTimeout = $this->maxWait;
 	}
 
 	/**
