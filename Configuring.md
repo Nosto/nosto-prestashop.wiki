@@ -2,11 +2,11 @@
 
 By clicking the modules `Configure` link in the modules listing of your PrestaShop backend, you will be redirected to the Nosto account configuration page were you can create and manage your Nosto accounts. You will need a Nosto account for each shop (multi-shop) and language in the installation.
 
-![](https://cloud.githubusercontent.com/assets/3352265/10041623/0b70e3e6-61ee-11e5-8ede-261e0e5ad015.png)
+![image](https://user-images.githubusercontent.com/2778820/53793993-b7bed980-3f37-11e9-994d-b956131bfa84.png)
 
-Creating the account is as easy as clicking the install button on the page. Note the email field above it. You will need to enter your own email to be able to activate your account. After clicking install, the window will refresh and show the account configuration.
+Creating the account is as easy as clicking the install button on the page. Note the email field above it. You will need to enter your own email to be able to activate your account. After clicking install, the window will refresh and show the get started screen. Simply click in go to Nosto admin button to open your account configuration.
 
-![](https://cloud.githubusercontent.com/assets/3352265/10041641/2bedf12c-61ee-11e5-848f-ca940288d9d1.png)
+![image](https://user-images.githubusercontent.com/2778820/53794125-feaccf00-3f37-11e9-985c-e46bb235bb5f.png)
 
 You can also connect and existing Nosto account to a shop, by using the link below the install button. This will take you to Nosto where you choose the account to connect, and you will then be redirected back where you will see the same configuration screen as when having created a new account.
 
