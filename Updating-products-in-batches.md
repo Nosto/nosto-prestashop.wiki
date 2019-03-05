@@ -43,7 +43,7 @@ class MyNostoCron extends Module
      */
     public function install()
     {
-        parent::install();
+        return parent::install();
     }
 }
 ```
