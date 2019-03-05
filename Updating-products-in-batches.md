@@ -14,6 +14,7 @@ if (!defined('_PS_VERSION_'))
  */
 class MyNostoCron extends Module
 {
+
     /**
      * Constructor.
      *
@@ -24,19 +25,21 @@ class MyNostoCron extends Module
         $this->name = 'mynostocron';
         $this->tab = 'advertising_marketing';
         $this->version = '0.1.0';
-        $this->author = 'Nosto';
+        $this->author = 'YourName';
         $this->need_instance = 1;
         $this->bootstrap = true;
-        $this->ps_versions_compliancy = array('min' => '1.4', 'max' => _PS_VERSION_);
-
+        $this->ps_versions_compliancy = array(
+            'min' => '1.4',
+            'max' => _PS_VERSION_
+        );
         parent::__construct();
-
         $this->displayName = $this->l('My Nosto Cron');
         $this->description = $this->l('Module for adding Nosto custom cron job');
     }
 
     /**
      * Module installer.
+     *
      * @return bool
      */
     public function install()
