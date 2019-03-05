@@ -7,7 +7,7 @@ Nosto for Prestashop natively supports variations.
 For example, you might sell a t-shirt with two options, such as size and color. The size option might have three option values: small, medium, or large. The color option might have two option values: blue or green. A variant from these options could be a small, blue t-shirt.
 
 
-Once variations are enabled, you will be able to preview by navigating any product page and previewing it by appending `nostodebug=true` to the URLs query string.
+Once variations are enabled, you will be able to preview by navigating any product page and previewing it by appending `?nostodebug=true` to the URLs query string.
 
 ![Preview Variations](https://user-images.githubusercontent.com/327432/34206624-fc197872-e58f-11e7-8fb6-4cd1af6d978a.png)
 
