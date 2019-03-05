@@ -132,7 +132,7 @@ Nosto module dispatches following hooks.
 | `NostoCustomer`                 | `actionNostoCustomerLoadAfter`            |
 | `NostoExchangeRates`            | `actionNostoExchangeRatesLoadAfter`       |
 | `NostoIframe`                   | `actionNostoIframeLoadAfter`              |
-| `NostoOauth`                    | `actionNostoOauthLoadAfter`               | 
+| `NostoOauth`                    | `actionNostoOAuthLoadAfter`               | 
 | `NostoOrder`                    | `actionNostoOrderLoadAfter`               |
 | `NostoProduct`                  | `actionNostoProductLoadAfter`             |
 | `NostoSearch`                   | `actionNostoBrandLoadAfter`               |
