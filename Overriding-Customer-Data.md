@@ -20,9 +20,7 @@ class MyNosto extends Module
      *
      * Defines the module.
      */
-    public
-
-    function __construct()
+    public function __construct()
     {
         $this->name = 'mynosto';
         $this->tab = 'advertising_marketing';
@@ -46,9 +44,7 @@ class MyNosto extends Module
      *
      * @return bool
      */
-    public
-
-    function install()
+    public function install()
     {
         return (
             parent::install()
