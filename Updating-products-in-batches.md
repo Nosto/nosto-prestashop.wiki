@@ -1,6 +1,5 @@
-This article describes how to create custom "cron controller" for updating product data to Nosto. Please note that this example should NOT be used as is. This example fetches products with given limit and offset sorted by last updated timestamp. You MUST implement a logic to only update products that have been changed. This can be achieved for example by checking when the product was last updated and only update the changed ones. This controller does not have any authentication either. The controller is only accessible from localhost.
+This article describes how to create custom "cron controller" for updating product data to Nosto. Please note that this example should NOT be used as is. This example fetches products with the given limit and offset, sorted by last updated timestamp. You MUST implement the logic to only update products that have been changed. This can be achieved for example by checking when the product was last updated and only update the changed ones. This controller does not have any authentication either. The controller is only accessible from localhost.
 
-In this example we create new "mini-module" for product updates. The module consists of two files, the bootstrap and the actual controller. In order to use this module create directory `mynostocron` under your Prestashop's `modules` (`__PSDIR__/modules/mynostocron`). Place the two files below into appropriate locations and remember to modify logic what products should be updated.
 
 File `modules/mynostocron/mynostocron.php`
 ```php
