@@ -19,6 +19,10 @@ The module adds a default set of recommendation elements to the shop, that can b
 | Search   | `nosto-page-search1`   | Search and Visit related Recommendations  | `HOOK_TOP`               | `HOOK_SEARCH_TOP`      |
 | Search   | `nosto-page-search2`   | Browsing History                          | `HOOK_TOP`               | `HOOK_SEARCH_FOOTER`   |
 | Order    | `thankyou-nosto-1`     | Order Related Recommendations             | `HOOK_ORDER_CONFIRMATION`|                        |
+| Order    | `thankyou-nosto-2`     |                                           | `HOOK_ORDER_CONFIRMATION`|                        |
+| 404      | `notfound-nosto-1`     | Browsing History related Recommendations  | `HOOK_TOP`               |                        |
+| 404      | `notfound-nosto-2`     | Best Sellers and Trending Products        | `HOOK_TOP`               |                        |
+| 404      | `notfound-nosto-3`     | Landing Page Recommendations              | `HOOK_TOP`               |                        |
 
 ### Custom Hooks:
 
